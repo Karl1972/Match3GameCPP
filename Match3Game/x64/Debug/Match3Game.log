@@ -1,0 +1,26 @@
+﻿  The vcpkg manifest was disabled, but we found a manifest file in C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\. You may want to enable vcpkg manifests in your properties page or pass /p:VcpkgEnableManifest=true to the msbuild invocation.
+  Match3Game.cpp
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(100,10): warning C4244: '=': conversione da 'int' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(101,10): warning C4244: '=': conversione da 'int' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(105,16): warning C4244: 'inizializzazione': conversione da 'int' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(106,22): warning C4244: '=': conversione da 'double' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(107,22): warning C4244: '=': conversione da 'double' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(112,15): warning C4244: '=': conversione da 'int' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(119,14): warning C4267: 'inizializzazione': conversione da 'size_t' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(276,13): warning C4244: 'argomento': conversione da 'time_t' a 'unsigned int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(308,13): warning C4244: 'inizializzazione': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(309,13): warning C4244: 'inizializzazione': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(321,13): warning C4244: 'inizializzazione': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(322,13): warning C4244: 'inizializzazione': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(469,36): warning C4244: '+=': conversione da 'double' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(476,24): warning C4244: 'argomento': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(476,17): warning C4244: 'argomento': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(482,30): warning C4244: 'argomento': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(482,23): warning C4244: 'argomento': conversione da 'float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(498,21): warning C4244: 'argomento': conversione da 'const float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(498,16): warning C4244: 'argomento': conversione da 'const float' a 'int'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(508,21): warning C4244: 'inizializzazione': conversione da 'double' a 'float'. Possibile perdita di dati.
+C:\Users\carlo\OneDrive\Desktop\Match3Game\Match3Game\Match3Game.cpp(510,41): warning C4244: 'argomento': conversione da 'float' a 'int'. Possibile perdita di dati.
+  Match3Game.vcxproj -> C:\Users\carlo\OneDrive\Desktop\Match3Game\x64\Debug\Match3Game.exe
+  "pwsh.exe" non è riconosciuto come comando interno o esterno,
+   un programma eseguibile o un file batch.
